@@ -28,7 +28,7 @@
 | **[JARVIS Desktop Assistant](https://github.com/Mrityunjay-2005/jarvis-dextop-assistant)** | A Python assistant prototype with voice, chat, automation, and image generation. [Explore backend](https://github.com/Mrityunjay-2005/jarvis-dextop-assistant/tree/main/Backend) |
 | **[MARS Storefront](https://github.com/Mrityunjay-2005/MARS-ecommerce-website)** | A storefront frontend with product browsing, comparison, wishlist, and checkout screens. [Explore storefront](https://github.com/Mrityunjay-2005/MARS-ecommerce-website#readme) |
 
-## ![Experience](https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/5952629d4aaf726a6a30e962ce0e3386ccccbe4a/assets/glass-experience.svg)
+## Experience
 
 **Web Development & AI Automation Intern · Chrynex Entertainment Pvt. Ltd.**  
 Aug–Nov 2026  
@@ -38,7 +38,7 @@ Built responsive interfaces with **React and TypeScript** and used **n8n** to co
 Jun–Dec 2025  
 Worked on **medical image classification** and **time-series forecasting**. Implemented CNN and ResNet models for vision tasks, tuned and evaluated models, and deployed with **Streamlit**.
 
-## ![Tech stack](https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/5952629d4aaf726a6a30e962ce0e3386ccccbe4a/assets/glass-tech-stack.svg)
+## Tech stack
 
 | Area | Tools |
 | :-- | :-- |
