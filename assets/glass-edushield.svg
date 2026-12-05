@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="108" viewBox="0 0 520 108" role="img" aria-labelledby="title">
+<title id="title">EduShield · Coding-exam prototype</title>
+<defs>
+ <linearGradient id="glass" x1="0%" y1="0%" x2="92%" y2="85%"><stop stop-color="#464556"/><stop offset=".29" stop-color="#292b39"/><stop offset=".73" stop-color="#21222d"/><stop offset="1" stop-color="#39384b"/></linearGradient>
+ <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="90%"><stop stop-color="#eae8fc" stop-opacity=".71"/><stop offset=".45" stop-color="#b9b7d1" stop-opacity=".25"/><stop offset="1" stop-color="#dfdbff" stop-opacity=".49"/></linearGradient>
+ <linearGradient id="gleam"><stop stop-color="white" stop-opacity="0"/><stop offset=".32" stop-color="white" stop-opacity=".55"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+ <radialGradient id="pool" cx="93%" cy="0%" r="75%"><stop stop-color="#beb8ed" stop-opacity=".29"/><stop offset="1" stop-color="#beb8ed" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="2" y="5" width="516" height="101" rx="21" fill="#101018" fill-opacity=".54"/>
+<rect x="1.5" y="1.5" width="517" height="102" rx="21" fill="url(#glass)" stroke="url(#rim)"/>
+<rect x="2" y="2" width="516" height="101" rx="20" fill="url(#pool)"/>
+<path d="M21 8c4-2 8-3 15-3h290" fill="none" stroke="url(#gleam)" stroke-width="1.3"/>
+<path d="M13 2 23 6v7c0 6-4 10-10 13C7 23 3 19 3 13V6l10-4zm-4 11 3 3 5-6" transform="translate(26 39)" fill="none" stroke="#ddd9fa" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="74" y="48" fill="#f8f7ff" font-family="system-ui,Arial,sans-serif" font-size="31" font-weight="650">EduShield</text>
+<text x="74" y="73" fill="#dcd9ee" font-family="system-ui,Arial,sans-serif" font-size="17">Coding-exam prototype</text><path d="m479 60 13-13m-10 0h10v10" fill="none" stroke="#e4defb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
