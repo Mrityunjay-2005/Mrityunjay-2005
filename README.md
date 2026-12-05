@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="960" alt="Mrityunjay Acharya · Applied machine learning, data analytics, and Python automation">
+  <img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/56d1e477bb10a84ba8e38c2e13e75f0387b73bf1/assets/profile-banner.svg" width="960" alt="Mrityunjay Acharya · Applied machine learning, data analytics, and Python automation">
 </p>
 
 <p align="center"><strong>Final-year AI/ML engineering student</strong><br>Open to full-time roles in AI/ML, data analytics, and AI automation.</p>
 
 <p align="center">
-  <a href="https://mrityunjayy.netlify.app/"><img src="assets/view-portfolio.svg" width="132" alt="View portfolio"></a>
-  <a href="https://mrityunjayy.netlify.app/Mrityunjay_Acharya_Resume.pdf"><img src="assets/view-resume.svg" width="132" alt="View résumé"></a>
-  <a href="mailto:acharyamrityunjay05@gmail.com?subject=Opportunity%20for%20Mrityunjay%20Acharya&amp;body=Hi%20Mrityunjay%2C%0D%0A%0D%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%0D%0A%0D%0ARole%3A%0D%0ACompany%3A%0D%0ARole%20link%20(optional)%3A%0D%0A%0D%0AAre%20you%20available%20for%20a%20quick%20chat%3F"><img src="assets/email-me.svg" width="132" alt="Email me"></a>
-  <a href="https://wa.me/917021090672?text=Hi%20Mrityunjay%2C%20I%20found%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%20Are%20you%20available%20for%20a%20quick%20chat%3F"><img src="assets/whatsapp-me.svg" width="132" alt="WhatsApp me"></a>
+  <a href="https://mrityunjayy.netlify.app/"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/56d1e477bb10a84ba8e38c2e13e75f0387b73bf1/assets/view-portfolio.svg" width="145" alt="View portfolio"></a>
+  <a href="https://mrityunjayy.netlify.app/Mrityunjay_Acharya_Resume.pdf"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/56d1e477bb10a84ba8e38c2e13e75f0387b73bf1/assets/view-resume.svg" width="145" alt="View résumé"></a>
+  <a href="mailto:acharyamrityunjay05@gmail.com?subject=Opportunity%20for%20Mrityunjay%20Acharya&amp;body=Hi%20Mrityunjay%2C%0D%0A%0D%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%0D%0A%0D%0ARole%3A%0D%0ACompany%3A%0D%0ARole%20link%20(optional)%3A%0D%0A%0D%0AAre%20you%20available%20for%20a%20quick%20chat%3F"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/56d1e477bb10a84ba8e38c2e13e75f0387b73bf1/assets/email-me.svg" width="145" alt="Email me"></a>
+  <a href="https://wa.me/917021090672?text=Hi%20Mrityunjay%2C%20I%20found%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%20Are%20you%20available%20for%20a%20quick%20chat%3F"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/56d1e477bb10a84ba8e38c2e13e75f0387b73bf1/assets/whatsapp-me.svg" width="145" alt="WhatsApp me"></a>
 </p>
 
 ---
