@@ -1,42 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" role="img" aria-labelledby="t d">
-<title id="t">Mrityunjay Acharya</title><desc id="d">Applied machine learning, data analytics, and Python automation. Copper and mint data contours on a deep navy background.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" aria-labelledby="title description">
+<title id="title">Mrityunjay Acharya</title>
+<desc id="description">Applied machine learning, data analytics, and Python automation. Frosted glass on a charcoal background.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b2d"/><stop offset="1" stop-color="#0a1020"/></linearGradient>
- <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6ffdb"/><stop offset=".62" stop-color="#59e6bd"/><stop offset="1" stop-color="#32bfae"/></linearGradient>
- <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc489"/><stop offset="1" stop-color="#fc8b64"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#1dc7ab" stop-opacity=".32"/><stop offset="1" stop-color="#1dc7ab" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" stroke="#7ea2b4" stroke-opacity=".17" fill="none"/></pattern>
- <clipPath id="frame"><rect width="960" height="332" rx="22"/></clipPath>
+  <clipPath id="panel"><rect x="1" y="1" width="958" height="308" rx="24"/></clipPath>
+  <radialGradient id="background" cx="83%" cy="27%" r="82%"><stop stop-color="#333346"/><stop offset=".62" stop-color="#1d1e29"/><stop offset="1" stop-color="#14151c"/></radialGradient>
+  <linearGradient id="surface" x1="0%" y1="0%" x2="80%" y2="100%"><stop stop-color="#fff" stop-opacity=".25"/><stop offset=".19" stop-color="#e9edff" stop-opacity=".10"/><stop offset=".52" stop-color="#a7b6e6" stop-opacity=".04"/><stop offset=".8" stop-color="#d2d6fb" stop-opacity=".08"/><stop offset="1" stop-color="#e5e7ff" stop-opacity=".26"/></linearGradient>
+  <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#fff" stop-opacity=".67"/><stop offset=".27" stop-color="#d9defa" stop-opacity=".14"/><stop offset=".62" stop-color="#e2ddff" stop-opacity=".08"/><stop offset="1" stop-color="#edeaff" stop-opacity=".47"/></linearGradient>
+  <radialGradient id="ambient"><stop stop-color="#b7bced" stop-opacity=".39"/><stop offset="1" stop-color="#b7bced" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glint"><stop stop-color="#f6f6ff" stop-opacity="0"/><stop offset=".43" stop-color="#f6f6ff" stop-opacity=".7"/><stop offset="1" stop-color="#f6f6ff" stop-opacity="0"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+  <path id="form" d="M15 73C15 36 45 7 83 7h111c39 0 68 30 68 67v79c0 38-30 67-68 67H83c-38 0-68-30-68-68Z"/>
+  <clipPath id="lens"><use href="#form"/></clipPath>
 </defs>
-<g clip-path="url(#frame)">
- <rect width="960" height="332" fill="url(#bg)"/><ellipse cx="757" cy="167" rx="274" ry="224" fill="url(#glow)"/>
- <path d="M558 0h402v332H558z" fill="url(#grid)"/>
- <path d="M558 0v332" stroke="#bdd9ef" opacity=".19"/>
- <g fill="none" stroke="url(#mint)" stroke-width="1.4"><ellipse cx="750" cy="166" rx="15" ry="50" opacity="0.90" transform="rotate(-24 750 166)"/>
-<ellipse cx="750" cy="166" rx="25" ry="60" opacity="0.85" transform="rotate(-24 750 166)"/>
-<ellipse cx="750" cy="166" rx="35" ry="70" opacity="0.80" transform="rotate(-24 750 166)"/>
-<ellipse cx="750" cy="166" rx="45" ry="80" opacity="0.74" transform="rotate(-24 750 166)"/>
-<ellipse cx="750" cy="166" rx="55" ry="90" opacity="0.69" transform="rotate(-24 750 166)"/>
-<ellipse cx="750" cy="166" rx="65" ry="100" opacity="0.64" transform="rotate(-24 750 166)"/>
-<ellipse cx="750" cy="166" rx="75" ry="110" opacity="0.59" transform="rotate(-24 750 166)"/>
-<ellipse cx="750" cy="166" rx="85" ry="120" opacity="0.54" transform="rotate(-24 750 166)"/>
-<ellipse cx="750" cy="166" rx="95" ry="130" opacity="0.48" transform="rotate(-24 750 166)"/>
-<ellipse cx="750" cy="166" rx="105" ry="140" opacity="0.43" transform="rotate(-24 750 166)"/>
-<ellipse cx="750" cy="166" rx="115" ry="150" opacity="0.38" transform="rotate(-24 750 166)"/></g>
- <g fill="none" stroke="url(#copper)" stroke-width="1.1"><path d="M591 94 Q 743 15 908 123" opacity="0.32"/>
-<path d="M591 116 Q 743 58 908 142" opacity="0.38"/>
-<path d="M591 138 Q 743 101 908 161" opacity="0.43"/>
-<path d="M591 160 Q 743 144 908 180" opacity="0.48"/>
-<path d="M591 182 Q 743 187 908 199" opacity="0.54"/>
-<path d="M591 204 Q 743 230 908 218" opacity="0.59"/>
-<path d="M591 226 Q 743 273 908 237" opacity="0.65"/>
-<path d="M591 248 Q 743 316 908 256" opacity="0.71"/></g>
- <path d="M578 282 675 222 730 253 814 109 898 70" fill="none" stroke="#ffbc80" stroke-width="2.2"/>
- <g fill="#ffcf9b" stroke="#112030" stroke-width="2"><circle cx="675" cy="222" r="5"/><circle cx="730" cy="253" r="5"/><circle cx="814" cy="109" r="6"/><circle cx="898" cy="70" r="5"/></g>
- <path d="M47 44h45m9 0h12" fill="none" stroke="#ffb884" stroke-width="4" stroke-linecap="round"/>
- <text x="43" y="130" fill="#f3f8ff" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="700" letter-spacing="-4">Mrityunjay</text>
- <text x="43" y="211" fill="url(#mint)" font-family="Arial, Helvetica, sans-serif" font-size="89" font-weight="700" letter-spacing="-5">Acharya</text>
- <path d="M48 244h424" stroke="#b5cddb" stroke-opacity=".36"/>
- <text x="48" y="277" fill="#e0ecfd" font-family="Arial, Helvetica, sans-serif" font-size="23">Applied ML · Analytics · Python automation</text>
-</g><rect x="1" y="1" width="958" height="330" rx="21" fill="none" stroke="#607d94" stroke-width="2"/>
+<g clip-path="url(#panel)">
+  <path fill="url(#background)" d="M0 0h960v310H0z"/>
+  <ellipse fill="url(#ambient)" cx="785" cy="141" rx="215" ry="175"/>
+  <g transform="translate(654 32) rotate(-20 139 113)">
+    <use href="#form" transform="translate(2 19)" fill="#090914" fill-opacity=".69" filter="url(#shadow)"/>
+    <use href="#form" fill="url(#surface)" stroke="url(#rim)" stroke-width="1.5"/>
+    <path d="M35 46c12-21 30-30 58-30h82" fill="none" stroke="url(#glint)" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(600 33) rotate(15 139 113)">
+    <use href="#form" transform="translate(0 17)" fill="#060710" fill-opacity=".57" filter="url(#shadow)"/>
+    <g clip-path="url(#lens)">
+      <path d="M-6 176c58 1 74-73 122-84 49-11 68 30 164-28v148H-6Z" fill="#a9a7dd" fill-opacity=".16" filter="url(#soft)"/>
+      <path d="M-6 177c58 1 74-73 122-84 49-11 68 30 164-28" fill="none" stroke="#d4d9ff" stroke-opacity=".28" stroke-width="2" filter="url(#soft)"/>
+    </g>
+    <use href="#form" fill="url(#surface)" stroke="url(#rim)" stroke-width="1.5"/>
+    <path d="M26 70c2-30 29-53 61-53h104" fill="none" stroke="url(#glint)" stroke-width="2"/>
+    <path d="M93 210h95c29 0 50-17 59-38" fill="none" stroke="url(#glint)" stroke-width="1.4"/>
+  </g>
+  <text x="54" y="131" font-family="system-ui, Arial, sans-serif" font-size="64" font-weight="560" letter-spacing="-3" fill="#f6f6fc">Mrityunjay</text>
+  <text x="54" y="204" font-family="system-ui, Arial, sans-serif" font-size="76" font-weight="630" letter-spacing="-4" fill="#f6f6fc">Acharya</text>
+  <text x="57" y="253" font-family="system-ui, Arial, sans-serif" font-size="21" fill="#d0d0e1">Applied ML · Data analytics · Python automation</text>
+</g>
+<rect x="1" y="1" width="958" height="308" rx="24" fill="none" stroke="#b3bbd6" stroke-opacity=".23"/>
 </svg>
