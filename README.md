@@ -15,9 +15,9 @@
 
 ## Projects
 
-### [EduShield](https://github.com/Mrityunjay-2005/edushield) · Coding-exam prototype
+### [![EduShield · Coding-exam prototype](https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/5952629d4aaf726a6a30e962ce0e3386ccccbe4a/assets/glass-edushield.svg)](https://github.com/Mrityunjay-2005/edushield)
 
-> I built a Python desktop client for running coding exams and a web dashboard for reviewing exam activity. The project uses rules and a trained model to score activity for review.
+> I built a **PyQt desktop client** for running coding exams and a **Flask dashboard** for reviewing exam activity. A **scikit-learn model** and rule-based scoring flag activity for review.
 
 [Project overview](https://github.com/Mrityunjay-2005/edushield#readme) · [Desktop client](https://github.com/Mrityunjay-2005/edushield/blob/main/main.py) · [Dashboard source](https://github.com/Mrityunjay-2005/edushield/tree/main/frontend) · [Model training](https://github.com/Mrityunjay-2005/edushield/blob/main/ml/train_model.py)
 
@@ -28,17 +28,17 @@
 | **[JARVIS Desktop Assistant](https://github.com/Mrityunjay-2005/jarvis-dextop-assistant)** | A Python assistant prototype with voice, chat, automation, and image generation. [Explore backend](https://github.com/Mrityunjay-2005/jarvis-dextop-assistant/tree/main/Backend) |
 | **[MARS Storefront](https://github.com/Mrityunjay-2005/MARS-ecommerce-website)** | A storefront frontend with product browsing, comparison, wishlist, and checkout screens. [Explore storefront](https://github.com/Mrityunjay-2005/MARS-ecommerce-website#readme) |
 
-## Experience
+## ![Experience](https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/5952629d4aaf726a6a30e962ce0e3386ccccbe4a/assets/glass-experience.svg)
 
 **Web Development & AI Automation Intern · Chrynex Entertainment Pvt. Ltd.**  
 Aug–Nov 2026  
-Built responsive interfaces with React and TypeScript and used n8n to connect APIs and external services.
+Built responsive interfaces with **React and TypeScript** and used **n8n** to connect APIs and external services.
 
 **AI/ML Intern · Labmentix Pvt. Ltd.**  
 Jun–Dec 2025  
-Worked on medical image classification and time-series forecasting. Implemented CNN and ResNet models for vision tasks, tuned and evaluated models, and deployed with Streamlit.
+Worked on **medical image classification** and **time-series forecasting**. Implemented CNN and ResNet models for vision tasks, tuned and evaluated models, and deployed with **Streamlit**.
 
-## Tech stack
+## ![Tech stack](https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/5952629d4aaf726a6a30e962ce0e3386ccccbe4a/assets/glass-tech-stack.svg)
 
 | Area | Tools |
 | :-- | :-- |
