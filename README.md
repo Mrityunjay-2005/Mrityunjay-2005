@@ -1,6 +1,8 @@
-<h1 align="center">Mrityunjay</h1>
+<h1 align="center">Mrityunjay Acharya</h1>
 <p align="center"><strong>Applied machine learning · Data analytics · Python automation</strong></p>
 <p align="center">I build models, dashboards, and tools that make data easier to use.</p>
+
+<p align="center"><a href="https://mrityunjayy.netlify.app/">View my portfolio</a></p>
 
 ---
 
