@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="172" height="46" viewBox="0 0 172 46" role="img" aria-label="View portfolio">
-<defs><linearGradient id="tone" x2="1" y2="1"><stop stop-color="#a4f6d1"/><stop offset="1" stop-color="#58d8b7"/></linearGradient></defs>
-<rect x="0" y="1" width="172" height="44" rx="12" fill="#0c1726"/><rect x="1" y="1" width="170" height="41" rx="11" fill="url(#tone)" stroke="#a4f6d1"/>
-<rect x="8" y="7" width="30" height="29" rx="8" fill="#0a2824" fill-opacity=".095"/>
-<path d="M5 17 17 5m-8 0h8v8" transform="translate(14 13) scale(.76)" fill="none" stroke="#0a2824" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="44" y="27" fill="#0a2824" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">View portfolio</text>
-<path d="m150 18 4 4-4 4" fill="none" stroke="#0a2824" stroke-width="1.6" opacity=".75" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="49" viewBox="0 0 172 49" role="img" aria-label="View portfolio">
+<defs>
+ <linearGradient id="glass" x1="0%" y1="0%" x2="64%" y2="100%"><stop stop-color="#67637f"/><stop offset=".28" stop-color="#424053"/><stop offset=".73" stop-color="#242531"/><stop offset="1" stop-color="#363746"/></linearGradient>
+ <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#f8f5ff" stop-opacity=".76"/><stop offset=".45" stop-color="#e4e4ff" stop-opacity=".16"/><stop offset="1" stop-color="#d5d6fb" stop-opacity=".47"/></linearGradient>
+ <linearGradient id="shine"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".36" stop-color="#fff" stop-opacity=".68"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="2" y="5" width="168" height="41" rx="20.5" fill="#101018" fill-opacity=".58"/>
+<rect x="1.5" y="1.5" width="169" height="43" rx="21.5" fill="url(#glass)" stroke="url(#edge)"/>
+<path d="M17 7c3-2 6-2.5 12-2.5h102" fill="none" stroke="url(#shine)" stroke-width="1.2"/>
+<path d="M5 17 17 5m-8 0h8v8" transform="translate(16 14) scale(.75)" fill="none" stroke="#ddd9fd" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="28.6" fill="#fcfbff" font-family="system-ui,Arial,sans-serif" font-size="16" font-weight="600">View portfolio</text>
+<path d="m150 19 4 4-4 4" fill="none" stroke="#d1cee7" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
 </svg>
