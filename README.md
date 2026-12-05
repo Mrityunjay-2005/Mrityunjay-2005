@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/3383c03e290b6b8b8ec4ae4d72616d745379d452/assets/profile-banner.svg" width="960" alt="Mrityunjay Acharya · Applied machine learning, data analytics, and Python automation">
+  <img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/a8da8b49ff5616dba6b34503604e590646c5bd58/assets/tech-wallpaper.svg" width="960" alt="Animated circuit-board wallpaper with Python, scikit-learn, n8n, React, TypeScript, and SQL">
 </p>
+
+<h1 align="center">Hi 👋, I’m Mrityunjay Acharya</h1>
 
 <p align="center"><strong>Final-year AI/ML engineering student</strong><br>Open to full-time roles in AI/ML, data analytics, and AI automation.</p>
 
@@ -13,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/developer-welcome.gif" width="320" alt="Illustrated developer waving from behind a laptop">
+  <img src="assets/developer-welcome.gif" width="384" alt="Illustrated developer waving from behind a laptop">
 </p>
 
 ---
