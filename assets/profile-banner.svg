@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Mrityunjay Acharya</title>
+  <desc id="desc">Applied machine learning, data analytics, and Python automation. A mint contour pattern sits on a dark ink background.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1726"/><stop offset="1" stop-color="#101f31"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#1b9484" stop-opacity=".34"/><stop offset="1" stop-color="#1b9484" stop-opacity="0"/></radialGradient>
+    <linearGradient id="line" x2="1" y2="1"><stop stop-color="#5cf0c2"/><stop offset="1" stop-color="#7ca9f7"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#97adc9" stroke-opacity=".12"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="298" rx="23"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="300" fill="url(#bg)"/>
+    <ellipse cx="780" cy="150" rx="295" ry="200" fill="url(#halo)"/>
+    <path d="M597 0h363v300H597z" fill="url(#grid)"/>
+    <path d="M597 24v252" stroke="#96b4ca" stroke-opacity=".2"/>
+    <g fill="none" stroke="url(#line)">
+      <path d="M589 235 C648 211 663 100 733 94 S799 238 872 206 S926 108 983 111" opacity=".24"/>
+      <path d="M589 219 C644 197 661 87 733 81 S801 226 870 194 S928 94 983 96" opacity=".34"/>
+      <path d="M589 203 C643 182 659 73 733 68 S803 215 868 182 S930 80 983 81" opacity=".46"/>
+      <path d="M589 187 C642 167 657 60 733 55 S805 203 866 170 S932 66 983 66" opacity=".62"/>
+      <path d="M589 171 C641 152 655 47 733 42 S807 191 864 158 S934 52 983 51" opacity=".78"/>
+      <path d="M589 155 C640 137 653 34 733 29 S809 179 862 146 S936 38 983 36" stroke-width="2"/>
+    </g>
+    <g fill="#78f0ca"><circle cx="733" cy="29" r="4"/><circle cx="862" cy="146" r="4"/><circle cx="672" cy="132" r="3"/><circle cx="916" cy="220" r="3"/></g>
+    <rect x="47" y="51" width="36" height="4" rx="2" fill="#78f0ca"/>
+    <text x="46" y="110" fill="#e8f1ff" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="700" letter-spacing="-1.8">Mrityunjay</text>
+    <text x="46" y="174" fill="#78f0ca" font-family="Arial, Helvetica, sans-serif" font-size="67" font-weight="700" letter-spacing="-2.4">Acharya</text>
+    <text x="48" y="231" fill="#d0ddef" font-family="Arial, Helvetica, sans-serif" font-size="21">Applied ML · Data analytics · Python automation</text>
+  </g>
+  <rect x="1" y="1" width="958" height="298" rx="23" fill="none" stroke="#38536b" stroke-width="2"/>
+</svg>
