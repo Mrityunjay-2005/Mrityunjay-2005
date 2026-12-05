@@ -15,7 +15,7 @@
 
 ## Projects
 
-### [![EduShield · Coding-exam prototype](https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/5952629d4aaf726a6a30e962ce0e3386ccccbe4a/assets/glass-edushield.svg)](https://github.com/Mrityunjay-2005/edushield)
+<h3><a href="https://github.com/Mrityunjay-2005/edushield"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/5952629d4aaf726a6a30e962ce0e3386ccccbe4a/assets/glass-edushield.svg" width="244" alt="EduShield · Coding-exam prototype"></a></h3>
 
 > I built a **PyQt desktop client** for running coding exams and a **Flask dashboard** for reviewing exam activity. A **scikit-learn model** and rule-based scoring flag activity for review.
 
