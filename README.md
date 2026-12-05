@@ -30,13 +30,23 @@
 
 ## Experience
 
-**Web Development & AI Automation Intern** · Chrynex  
-Built AI-powered n8n workflows that connected APIs and external services.
+**Web Development & AI Automation Intern · Chrynex Entertainment Pvt. Ltd.**  
+Aug–Nov 2026  
+Built responsive interfaces with React and TypeScript and used n8n to connect APIs and external services.
+
+**AI/ML Intern · Labmentix Pvt. Ltd.**  
+Jun–Dec 2025  
+Worked on medical image classification and time-series forecasting. Implemented CNN and ResNet models for vision tasks, tuned and evaluated models, and deployed with Streamlit.
 
 ## Tech stack
 
-- **Machine learning & analytics** · Python, pandas, scikit-learn, Jupyter, Streamlit
-- **Automation & application development** · n8n, REST APIs, Flask, PyQt
-- **Frontend** · HTML, CSS, JavaScript
+| Area | Tools |
+| :-- | :-- |
+| **Machine learning & computer vision** | Python, scikit-learn, TensorFlow, Keras, OpenCV |
+| **Data analysis & visualization** | pandas, NumPy, Jupyter, Matplotlib, Plotly, Power BI |
+| **Automation & APIs** | n8n, REST APIs |
+| **Application development** | Flask, PyQt, Streamlit |
+| **Frontend** | React, TypeScript, JavaScript, Vite, HTML, CSS |
+| **Databases** | SQL, MySQL, SQLite |
 
 [Browse all public repositories](https://github.com/Mrityunjay-2005?tab=repositories)
