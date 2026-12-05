@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://mrityunjayy.netlify.app/"><img src="assets/view-portfolio.svg" width="132" alt="View portfolio"></a>
   <a href="https://mrityunjayy.netlify.app/Mrityunjay_Acharya_Resume.pdf"><img src="assets/view-resume.svg" width="132" alt="View résumé"></a>
-  <a href="https://mrityunjayy.netlify.app/#contact"><img src="assets/contact.svg" width="132" alt="Contact"></a>
+  <a href="mailto:acharyamrityunjay05@gmail.com"><img src="assets/contact.svg" width="132" alt="Contact"></a>
 </p>
 
 ---
