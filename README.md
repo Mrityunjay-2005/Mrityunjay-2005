@@ -13,24 +13,30 @@
 
 ---
 
-## Featured project · EduShield
+## Projects
 
-**A Python prototype for running and monitoring coding exams.** A PyQt desktop client captures exam activity, a Flask dashboard presents it, and a scoring module combines rules with a scikit-learn model.
+### [EduShield](https://github.com/Mrityunjay-2005/edushield) · Coding-exam prototype
+
+> I built a Python desktop client for running coding exams and a web dashboard for reviewing exam activity. The project uses rules and a trained model to score activity for review.
 
 [Project overview](https://github.com/Mrityunjay-2005/edushield#readme) · [Desktop client](https://github.com/Mrityunjay-2005/edushield/blob/main/main.py) · [Dashboard source](https://github.com/Mrityunjay-2005/edushield/tree/main/frontend) · [Model training](https://github.com/Mrityunjay-2005/edushield/blob/main/ml/train_model.py)
 
-## Selected work
-
-| Area | Project | Start with |
-| :-- | :-- | :-- |
-| **Analytics** | **[PhonePe Data Insights](https://github.com/Mrityunjay-2005/PhonePe_Data_Insights)** | [Dashboard source](https://github.com/Mrityunjay-2005/PhonePe_Data_Insights/blob/main/app.py) for exploring transactions by quarter, state, and district. |
-| **Machine learning** | **[Delivery Time Prediction](https://github.com/Mrityunjay-2005/Amazon_Delivery_Time_Prediction)** | [Project report](https://github.com/Mrityunjay-2005/Amazon_Delivery_Time_Prediction/blob/main/Amazon_Delivery_Time_Report.pdf) or [modeling notebook](https://github.com/Mrityunjay-2005/Amazon_Delivery_Time_Prediction/blob/main/Amazon_Delivery_Time_Prediction.ipynb) for the regression comparison. |
-| **Python automation** | **[JARVIS Desktop Assistant](https://github.com/Mrityunjay-2005/jarvis-dextop-assistant)** | [Backend modules](https://github.com/Mrityunjay-2005/jarvis-dextop-assistant/tree/main/Backend) for automation, chat, image generation, and voice. |
-| **Frontend** | **[MARS Storefront](https://github.com/Mrityunjay-2005/MARS-ecommerce-website)** | [Project overview](https://github.com/Mrityunjay-2005/MARS-ecommerce-website#readme) for product browsing, comparison, and checkout screens. |
+| Project | What I built |
+| :-- | :-- |
+| **[PhonePe Data Insights](https://github.com/Mrityunjay-2005/PhonePe_Data_Insights)** | An interactive dashboard for comparing transaction activity and device usage by quarter. [View dashboard code](https://github.com/Mrityunjay-2005/PhonePe_Data_Insights/blob/main/app.py) |
+| **[Delivery Time Prediction](https://github.com/Mrityunjay-2005/Amazon_Delivery_Time_Prediction)** | A regression workflow that estimates delivery time from trip distance, traffic, weather, and agent details. [Read report](https://github.com/Mrityunjay-2005/Amazon_Delivery_Time_Prediction/blob/main/Amazon_Delivery_Time_Report.pdf) · [Open notebook](https://github.com/Mrityunjay-2005/Amazon_Delivery_Time_Prediction/blob/main/Amazon_Delivery_Time_Prediction.ipynb) |
+| **[JARVIS Desktop Assistant](https://github.com/Mrityunjay-2005/jarvis-dextop-assistant)** | A Python assistant prototype with voice, chat, automation, and image generation. [Explore backend](https://github.com/Mrityunjay-2005/jarvis-dextop-assistant/tree/main/Backend) |
+| **[MARS Storefront](https://github.com/Mrityunjay-2005/MARS-ecommerce-website)** | A storefront frontend with product browsing, comparison, wishlist, and checkout screens. [Explore storefront](https://github.com/Mrityunjay-2005/MARS-ecommerce-website#readme) |
 
 ## Experience
 
-**Web Development & AI Automation Intern · Chrynex**  
-Built n8n workflows that connected APIs and external services.
+**Web Development & AI Automation Intern** · Chrynex  
+Built AI-powered n8n workflows that connected APIs and external services.
+
+## Tech stack
+
+- **Machine learning & analytics** · Python, pandas, scikit-learn, Jupyter, Streamlit
+- **Automation & application development** · n8n, REST APIs, Flask, PyQt
+- **Frontend** · HTML, CSS, JavaScript
 
 [Browse all public repositories](https://github.com/Mrityunjay-2005?tab=repositories)
