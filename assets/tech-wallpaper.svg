@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="225" viewBox="0 0 960 225" role="img" aria-labelledby="t d">
-<title id="t">Mrityunjay’s technology wallpaper</title><desc id="d">Frosted tiles featuring Python, scikit-learn, n8n, React, TypeScript, and SQL over animated circuit traces.</desc>
+<title id="t">Mrityunjay’s technology wallpaper</title><desc id="d">Frosted tiles featuring Python, scikit-learn, n8n, React, machine learning, and SQL over animated circuit traces.</desc>
 <defs><linearGradient id="tile-0" x2="85%" y2="100%"><stop stop-color="#8cc7ff" stop-opacity=".41"/><stop offset=".45" stop-color="#254472"/><stop offset="1" stop-color="#22253b"/></linearGradient><linearGradient id="tile-1" x2="85%" y2="100%"><stop stop-color="#d1adff" stop-opacity=".41"/><stop offset=".45" stop-color="#49346e"/><stop offset="1" stop-color="#22253b"/></linearGradient><linearGradient id="tile-2" x2="85%" y2="100%"><stop stop-color="#ffad90" stop-opacity=".41"/><stop offset=".45" stop-color="#61374b"/><stop offset="1" stop-color="#22253b"/></linearGradient><linearGradient id="tile-3" x2="85%" y2="100%"><stop stop-color="#85ede7" stop-opacity=".41"/><stop offset=".45" stop-color="#225562"/><stop offset="1" stop-color="#22253b"/></linearGradient><linearGradient id="tile-4" x2="85%" y2="100%"><stop stop-color="#a3b5ff" stop-opacity=".41"/><stop offset=".45" stop-color="#343f73"/><stop offset="1" stop-color="#22253b"/></linearGradient><linearGradient id="tile-5" x2="85%" y2="100%"><stop stop-color="#ffdc9e" stop-opacity=".41"/><stop offset=".45" stop-color="#5e434d"/><stop offset="1" stop-color="#22253b"/></linearGradient>
  <clipPath id="frame"><rect x="1" y="1" width="958" height="223" rx="21"/></clipPath>
  <linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#111d36"/><stop offset=".51" stop-color="#30234f"/><stop offset="1" stop-color="#112b37"/></linearGradient>
@@ -50,8 +50,8 @@
  <rect x="-48" y="-42" width="96" height="89" rx="16" fill="#0c0d17" opacity=".55"/>
  <rect x="-48" y="-47" width="96" height="89" rx="16" fill="url(#tile-4)" stroke="currentColor" stroke-opacity=".49"/>
  <path d="M-32-42H25" stroke="currentColor" opacity=".42" stroke-linecap="round"/>
- <g transform="translate(0 -9)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-14" y="-14" width="28" height="28" rx="4"/><path d="M-10-3h8m-4 0V8m16-9C8-4 2-4 2 0c0 3 8 1 8 5 0 4-6 5-9 2"/></g>
- <text x="0" y="24" text-anchor="middle" fill="#f0eef8" font-family="system-ui,Arial,sans-serif" font-size="12.5" font-weight="650">TypeScript</text>
+ <g transform="translate(0 -9)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 8V-8l6 9 6-9V8m8-16V8h12"/></g>
+ <text x="0" y="24" text-anchor="middle" fill="#f0eef8" font-family="system-ui,Arial,sans-serif" font-size="10.8" font-weight="650">Machine learning</text>
  </g></g>
 <g transform="translate(757 128) rotate(14)">
  <g color="#ffdc9e"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6.25s" repeatCount="indefinite"/>
