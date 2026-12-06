@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/developer-workbench.gif" width="384" alt="Animated developer at a laptop with a training chart, a wave, and a night sky">
+  <img src="assets/developer-night-shift.gif" width="384" alt="Animated developer at a laptop with a training chart, a wave, and a night sky">
 </p>
 
 ---
