@@ -4,8 +4,6 @@
 
 <h1 align="center">Hi 👋, I’m Mrityunjay Acharya</h1>
 
-<p align="center"><strong>Final-year AI/ML engineering student</strong><br>Open to full-time roles in AI/ML, data analytics, and AI automation.</p>
-
 <p align="center">
   <a href="https://mrityunjayy.netlify.app/"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/09162c93d0aff89cc29a60ccdfccb14437687c5a/assets/view-portfolio.svg" width="145" alt="View portfolio"></a>
   <a href="https://mrityunjayy.netlify.app/Mrityunjay_Acharya_Resume.pdf"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/09162c93d0aff89cc29a60ccdfccb14437687c5a/assets/view-resume.svg" width="145" alt="View résumé"></a>
@@ -14,9 +12,17 @@
   <a href="https://wa.me/917021090672?text=Hi%20Mrityunjay%2C%20I%20found%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%20Are%20you%20available%20for%20a%20quick%20chat%3F"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/09162c93d0aff89cc29a60ccdfccb14437687c5a/assets/whatsapp-me.svg" width="145" alt="WhatsApp me"></a>
 </p>
 
-<p align="center">
-  <img src="assets/hi.gif" width="384" alt="Animated developer waving from behind a laptop">
-</p>
+<table align="center">
+  <tr>
+    <td width="248" align="center" valign="middle">
+      <img src="assets/hi.gif" width="248" alt="Animated developer waving from behind a laptop">
+    </td>
+    <td width="380" valign="middle">
+      <p>I’m a <strong>final-year AI/ML engineering student</strong>. I build and compare machine learning models, turn data into interactive dashboards, and automate workflows with Python and n8n.</p>
+      <p><strong>Open to full-time roles</strong> in AI/ML, data analytics, and AI automation.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
