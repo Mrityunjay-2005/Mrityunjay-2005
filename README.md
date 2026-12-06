@@ -26,6 +26,73 @@
 
 ---
 
+## Languages and Tools
+
+### Programming & frontend
+
+<p>
+  <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" width="39" alt="Python" title="Python"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg" width="39" alt="JavaScript" title="JavaScript"></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/typescript/typescript-original.svg" width="39" alt="TypeScript" title="TypeScript"></a>
+  <a href="https://www.open-std.org/jtc1/sc22/wg14/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/c/c-original.svg" width="39" alt="C" title="C"></a>
+  <a href="https://html.spec.whatwg.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/html5/html5-original.svg" width="39" alt="HTML" title="HTML"></a>
+  <a href="https://www.w3.org/Style/CSS/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/css3/css3-original.svg" width="39" alt="CSS" title="CSS"></a>
+  <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg" width="39" alt="React" title="React"></a>
+  <a href="https://vite.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/vite/vite-original.svg" width="39" alt="Vite" title="Vite"></a>
+</p>
+
+### Machine learning & computer vision
+
+<p>
+  <a href="https://scikit-learn.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/scikitlearn/scikitlearn-original.svg" width="39" alt="scikit-learn" title="scikit-learn"></a>
+  <a href="https://www.tensorflow.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/tensorflow/tensorflow-original.svg" width="39" alt="TensorFlow" title="TensorFlow"></a>
+  <a href="https://keras.io/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/keras/keras-original.svg" width="39" alt="Keras" title="Keras"></a>
+  <a href="https://opencv.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/opencv/opencv-original.svg" width="39" alt="OpenCV" title="OpenCV"></a>
+  <a href="https://developers.google.com/edge/mediapipe/solutions"><img src="https://developers.google.com/static/mediapipe/images/mediapipe_icon.svg" width="39" alt="MediaPipe" title="MediaPipe"></a>
+  <a href="https://www.pycaret.net/en/stable/index.html"><img src="https://raw.githubusercontent.com/pycaret/pycaret/5ec8f6622bff8a9089f8b2434ac0cd3809f9d65d/docs/images/logo.png" width="72" alt="PyCaret" title="PyCaret"></a>
+</p>
+
+### Data, visualization & databases
+
+<p>
+  <a href="https://pandas.pydata.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/pandas/pandas-original.svg" width="39" alt="pandas" title="pandas"></a>
+  <a href="https://numpy.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/numpy/numpy-original.svg" width="39" alt="NumPy" title="NumPy"></a>
+  <a href="https://jupyter.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/jupyter/jupyter-original.svg" width="39" alt="Jupyter" title="Jupyter"></a>
+  <a href="https://matplotlib.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/matplotlib/matplotlib-original.svg" width="39" alt="Matplotlib" title="Matplotlib"></a>
+  <a href="https://plotly.com/python/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/plotly/plotly-original.svg" width="39" alt="Plotly" title="Plotly"></a>
+  <a href="https://www.microsoft.com/en-us/power-platform/products/power-bi"><img src="https://raw.githubusercontent.com/gilbarbara/logos/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/microsoft-power-bi.svg" width="39" alt="Power BI" title="Power BI"></a>
+  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/mysql/mysql-original.svg" width="39" alt="MySQL" title="MySQL"></a>
+  <a href="https://sqlite.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/sqlite/sqlite-original.svg" width="39" alt="SQLite" title="SQLite"></a>
+  <a href="https://streamlit.io/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/streamlit/streamlit-original.svg" width="39" alt="Streamlit" title="Streamlit"></a>
+</p>
+
+### Automation, AI APIs & application frameworks
+
+<p>
+  <a href="https://n8n.io/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/n8n/n8n-original.svg" width="39" alt="n8n" title="n8n"></a>
+  <a href="https://ai.google.dev/gemini-api/docs"><img src="https://raw.githubusercontent.com/gilbarbara/logos/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/google-gemini-icon.svg" width="39" alt="Gemini API" title="Gemini API"></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/fastapi/fastapi-original.svg" width="39" alt="FastAPI" title="FastAPI"></a>
+  <a href="https://www.djangoproject.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/django/django-plain.svg" width="39" alt="Django" title="Django"></a>
+  <a href="https://flask.palletsprojects.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/flask/flask-original.svg" width="39" alt="Flask" title="Flask"></a>
+  <a href="https://www.riverbankcomputing.com/software/pyqt/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/qt/qt-original.svg" width="39" alt="PyQt" title="PyQt"></a>
+</p>
+
+### Developer & design tools
+
+<p>
+  <a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/vscode/vscode-original.svg" width="39" alt="Visual Studio Code" title="Visual Studio Code"></a>
+  <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg" width="39" alt="Git" title="Git"></a>
+  <a href="https://github.com/"><img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="39" alt="GitHub" title="GitHub"></a>
+  <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/docker/docker-original.svg" width="39" alt="Docker" title="Docker"></a>
+  <a href="https://www.adobe.com/products/photoshop.html"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/photoshop/photoshop-original.svg" width="39" alt="Adobe Photoshop" title="Adobe Photoshop"></a>
+  <a href="https://www.adobe.com/products/illustrator.html"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/illustrator/illustrator-original.svg" width="39" alt="Adobe Illustrator" title="Adobe Illustrator"></a>
+  <a href="https://www.canva.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/canva/canva-original.svg" width="39" alt="Canva" title="Canva"></a>
+</p>
+
+**Methods** · SQL · OOP · data structures and algorithms · responsive web design · REST API integration · workflow automation · prompt engineering · CNNs and ResNet · model training
+
+**Currently learning** · AI agents · Docker
+
 ## Projects
 
 <h3><a href="https://github.com/Mrityunjay-2005/automl-main"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/09162c93d0aff89cc29a60ccdfccb14437687c5a/assets/glass-automl.svg" width="244" alt="AutoML Workbench · Automated model comparison"></a></h3>
@@ -58,15 +125,5 @@ Built responsive interfaces with **React and TypeScript** and used **n8n** to co
 Jun–Dec 2025  
 Worked on **medical image classification** and **time-series forecasting**. Implemented CNN and ResNet models for vision tasks, tuned and evaluated models, and deployed with **Streamlit**.
 
-## Tech stack
-
-| Area | Tools |
-| :-- | :-- |
-| 🟣 **Machine learning & computer vision** | Python, scikit-learn, TensorFlow, Keras, OpenCV |
-| 🔵 **Data analysis & visualization** | pandas, NumPy, Jupyter, Matplotlib, Plotly, Power BI |
-| 🟠 **Automation & APIs** | n8n, REST APIs |
-| 🟢 **Application development** | Flask, PyQt, Streamlit |
-| 🟡 **Frontend** | React, TypeScript, JavaScript, Vite, HTML, CSS |
-| 🔴 **Databases** | SQL, MySQL, SQLite |
 
 [Browse all public repositories](https://github.com/Mrityunjay-2005?tab=repositories)
