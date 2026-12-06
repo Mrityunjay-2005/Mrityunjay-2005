@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/pixel-desk-wave.gif" width="384" alt="Pixel-art developer at a laptop waving and nodding hello">
+  <img src="assets/hi.gif" width="384" alt="Animated developer waving from behind a laptop">
 </p>
 
 ---
