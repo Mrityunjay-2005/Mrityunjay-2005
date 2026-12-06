@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/a8da8b49ff5616dba6b34503604e590646c5bd58/assets/tech-wallpaper.svg" width="960" alt="Animated circuit-board wallpaper with Python, scikit-learn, n8n, React, TypeScript, and SQL">
+  <img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/92ae97590fa978308d3c27222d34856252fb30f3/assets/tech-wallpaper.svg" width="960" alt="Animated circuit-board wallpaper with Python, scikit-learn, n8n, React, TypeScript, and SQL">
 </p>
 
 <h1 align="center">Hi 👋, I’m Mrityunjay Acharya</h1>
@@ -7,11 +7,11 @@
 <p align="center"><strong>Final-year AI/ML engineering student</strong><br>Open to full-time roles in AI/ML, data analytics, and AI automation.</p>
 
 <p align="center">
-  <a href="https://mrityunjayy.netlify.app/"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/3383c03e290b6b8b8ec4ae4d72616d745379d452/assets/view-portfolio.svg" width="145" alt="View portfolio"></a>
-  <a href="https://mrityunjayy.netlify.app/Mrityunjay_Acharya_Resume.pdf"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/3383c03e290b6b8b8ec4ae4d72616d745379d452/assets/view-resume.svg" width="145" alt="View résumé"></a>
-  <a href="https://www.linkedin.com/in/mrityunjay-acharya-a570b5280/"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/47cdada7d7823ac8906a21f7b502c6128e988aa7/assets/linkedin.svg" width="145" alt="LinkedIn"></a>
-  <a href="mailto:acharyamrityunjay05@gmail.com?subject=Opportunity%20for%20Mrityunjay%20Acharya&amp;body=Hi%20Mrityunjay%2C%0D%0A%0D%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%0D%0A%0D%0ARole%3A%0D%0ACompany%3A%0D%0ARole%20link%20(optional)%3A%0D%0A%0D%0AAre%20you%20available%20for%20a%20quick%20chat%3F"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/3383c03e290b6b8b8ec4ae4d72616d745379d452/assets/email-me.svg" width="145" alt="Email me"></a>
-  <a href="https://wa.me/917021090672?text=Hi%20Mrityunjay%2C%20I%20found%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%20Are%20you%20available%20for%20a%20quick%20chat%3F"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/3383c03e290b6b8b8ec4ae4d72616d745379d452/assets/whatsapp-me.svg" width="145" alt="WhatsApp me"></a>
+  <a href="https://mrityunjayy.netlify.app/"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/92ae97590fa978308d3c27222d34856252fb30f3/assets/view-portfolio.svg" width="145" alt="View portfolio"></a>
+  <a href="https://mrityunjayy.netlify.app/Mrityunjay_Acharya_Resume.pdf"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/92ae97590fa978308d3c27222d34856252fb30f3/assets/view-resume.svg" width="145" alt="View résumé"></a>
+  <a href="https://www.linkedin.com/in/mrityunjay-acharya-a570b5280/"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/92ae97590fa978308d3c27222d34856252fb30f3/assets/linkedin.svg" width="145" alt="LinkedIn"></a>
+  <a href="mailto:acharyamrityunjay05@gmail.com?subject=Opportunity%20for%20Mrityunjay%20Acharya&amp;body=Hi%20Mrityunjay%2C%0D%0A%0D%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%0D%0A%0D%0ARole%3A%0D%0ACompany%3A%0D%0ARole%20link%20(optional)%3A%0D%0A%0D%0AAre%20you%20available%20for%20a%20quick%20chat%3F"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/92ae97590fa978308d3c27222d34856252fb30f3/assets/email-me.svg" width="145" alt="Email me"></a>
+  <a href="https://wa.me/917021090672?text=Hi%20Mrityunjay%2C%20I%20found%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%20Are%20you%20available%20for%20a%20quick%20chat%3F"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/92ae97590fa978308d3c27222d34856252fb30f3/assets/whatsapp-me.svg" width="145" alt="WhatsApp me"></a>
 </p>
 
 <p align="center">
