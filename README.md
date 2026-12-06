@@ -22,6 +22,13 @@
 
 ## Projects
 
+### [AutoML Workbench](https://github.com/Mrityunjay-2005/automl-main) · Automated model comparison
+
+> Upload a tabular dataset, choose a target, and compare classification or regression models in the browser. Review the leaderboard and export the selected model with a Python prediction script.
+
+**Python · FastAPI · PyCaret · React**  
+[Project walkthrough](https://github.com/Mrityunjay-2005/automl-main#readme) · [Training pipeline](https://github.com/Mrityunjay-2005/automl-main/blob/main/backend/training.py) · [Results UI](https://github.com/Mrityunjay-2005/automl-main/blob/main/frontend/src/pages/Results.jsx)
+
 <h3><a href="https://github.com/Mrityunjay-2005/edushield"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/5952629d4aaf726a6a30e962ce0e3386ccccbe4a/assets/glass-edushield.svg" width="244" alt="EduShield · Coding-exam prototype"></a></h3>
 
 > I built a **PyQt desktop client** for running coding exams and a **Flask dashboard** for reviewing exam activity. A **scikit-learn model** and rule-based scoring flag activity for review.
