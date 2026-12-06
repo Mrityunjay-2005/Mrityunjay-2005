@@ -22,7 +22,7 @@
 
 ## Projects
 
-### [AutoML Workbench](https://github.com/Mrityunjay-2005/automl-main) · Automated model comparison
+<h3><a href="https://github.com/Mrityunjay-2005/automl-main"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/95d91b370ddb28514a8a597b46c9d5f3e4917baa/assets/glass-automl.svg" width="244" alt="AutoML Workbench · Automated model comparison"></a></h3>
 
 > Upload a tabular dataset, choose a target, and compare classification or regression models in the browser. Review the leaderboard and export the selected model with a Python prediction script.
 
