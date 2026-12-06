@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/09162c93d0aff89cc29a60ccdfccb14437687c5a/assets/tech-wallpaper.svg" width="960" alt="Ember ribbon wallpaper with side circuits and glass cards for Python, scikit-learn, n8n, React, machine learning, and SQL">
+  <img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/3a9fc286269f4154b324d0e5d17a3c37ecfb5346/assets/tech-wallpaper.svg" width="960" alt="Ember ribbon wallpaper with side circuits and glass cards for Python, scikit-learn, n8n, React, machine learning, and SQL">
 </p>
 
 <h1 align="center">Hi 👋, I’m Mrityunjay Acharya</h1>
