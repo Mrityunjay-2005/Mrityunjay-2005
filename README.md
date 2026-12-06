@@ -15,7 +15,8 @@
 </p>
 
 <p align="center">
-  <img src="assets/developer-copper-desk.gif" width="384" alt="Animated developer at a laptop with a training chart, a wave, and a night sky">
+  <img src="assets/developer-footage.gif" width="384" alt="Live-action clip of a young man working at his laptop"><br>
+  <sub>Stock footage by <a href="https://www.pexels.com/video/a-young-man-busy-working-on-his-laptop-5495843/">Pavel Danilyuk</a></sub>
 </p>
 
 ---
