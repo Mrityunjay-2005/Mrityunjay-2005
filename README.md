@@ -15,8 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/developer-footage.gif" width="384" alt="Live-action clip of a young man working at his laptop"><br>
-  <sub>Stock footage by <a href="https://www.pexels.com/video/a-young-man-busy-working-on-his-laptop-5495843/">Pavel Danilyuk</a></sub>
+  <img src="assets/pixel-hello.gif" width="384" alt="Pixel-art character in a blue hoodie waving hello">
 </p>
 
 ---
