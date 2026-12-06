@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="172" height="49" viewBox="0 0 172 49" role="img" aria-label="WhatsApp me">
 <defs>
- <linearGradient id="glass" x1="0%" y1="0%" x2="64%" y2="100%"><stop stop-color="#4b4b60"/><stop offset=".28" stop-color="#323240"/><stop offset=".73" stop-color="#242531"/><stop offset="1" stop-color="#363746"/></linearGradient>
- <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#f8f5ff" stop-opacity=".76"/><stop offset=".45" stop-color="#e4e4ff" stop-opacity=".16"/><stop offset="1" stop-color="#d5d6fb" stop-opacity=".47"/></linearGradient>
+ <linearGradient id="glass" x1="0%" y1="0%" x2="64%" y2="100%"><stop stop-color="#437f68"/><stop offset=".28" stop-color="#2d5a4b"/><stop offset=".73" stop-color="#204437"/><stop offset="1" stop-color="#386e55"/></linearGradient>
+ <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#a7efc4" stop-opacity=".76"/><stop offset=".45" stop-color="#e4e4ff" stop-opacity=".16"/><stop offset="1" stop-color="#d5d6fb" stop-opacity=".47"/></linearGradient>
  <linearGradient id="shine"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".36" stop-color="#fff" stop-opacity=".68"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 </defs>
 <rect x="2" y="5" width="168" height="41" rx="20.5" fill="#101018" fill-opacity=".58"/>
 <rect x="1.5" y="1.5" width="169" height="43" rx="21.5" fill="url(#glass)" stroke="url(#edge)"/>
 <path d="M17 7c3-2 6-2.5 12-2.5h102" fill="none" stroke="url(#shine)" stroke-width="1.2"/>
-<path d="M5 18 3 22l5-2a9 9 0 1 0-3-2zm4-9c0 4 3 7 7 7m-1-2 2 1-1 2M9 8l2 1-1 2" transform="translate(16 14) scale(.75)" fill="none" stroke="#ddd9fd" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 18 3 22l5-2a9 9 0 1 0-3-2zm4-9c0 4 3 7 7 7m-1-2 2 1-1 2M9 8l2 1-1 2" transform="translate(16 14) scale(.75)" fill="none" stroke="#a7efc4" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="43" y="28.6" fill="#fcfbff" font-family="system-ui,Arial,sans-serif" font-size="16" font-weight="600">WhatsApp me</text>
-<path d="m150 19 4 4-4 4" fill="none" stroke="#d1cee7" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="m150 19 4 4-4 4" fill="none" stroke="#a7efc4" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
 </svg>
