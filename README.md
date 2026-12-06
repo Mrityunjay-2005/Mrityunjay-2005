@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/4d4311f39698c6e848c4ba01dc662bd0e33ccdbd/assets/tech-wallpaper.svg" width="960" alt="Animated circuit-board wallpaper with Python, scikit-learn, n8n, React, machine learning, and SQL">
+  <img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/f2b7286e5b1441c151eca6bc0926a8b33640f55a/assets/tech-wallpaper.svg" width="960" alt="Animated circuit-board wallpaper with Python, scikit-learn, n8n, React, machine learning, and SQL">
 </p>
 
 <h1 align="center">Hi 👋, I’m Mrityunjay Acharya</h1>
@@ -7,11 +7,11 @@
 <p align="center"><strong>Final-year AI/ML engineering student</strong><br>Open to full-time roles in AI/ML, data analytics, and AI automation.</p>
 
 <p align="center">
-  <a href="https://mrityunjayy.netlify.app/"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/92ae97590fa978308d3c27222d34856252fb30f3/assets/view-portfolio.svg" width="145" alt="View portfolio"></a>
-  <a href="https://mrityunjayy.netlify.app/Mrityunjay_Acharya_Resume.pdf"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/92ae97590fa978308d3c27222d34856252fb30f3/assets/view-resume.svg" width="145" alt="View résumé"></a>
-  <a href="https://www.linkedin.com/in/mrityunjay-acharya-a570b5280/"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/92ae97590fa978308d3c27222d34856252fb30f3/assets/linkedin.svg" width="145" alt="LinkedIn"></a>
-  <a href="mailto:acharyamrityunjay05@gmail.com?subject=Opportunity%20for%20Mrityunjay%20Acharya&amp;body=Hi%20Mrityunjay%2C%0D%0A%0D%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%0D%0A%0D%0ARole%3A%0D%0ACompany%3A%0D%0ARole%20link%20(optional)%3A%0D%0A%0D%0AAre%20you%20available%20for%20a%20quick%20chat%3F"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/92ae97590fa978308d3c27222d34856252fb30f3/assets/email-me.svg" width="145" alt="Email me"></a>
-  <a href="https://wa.me/917021090672?text=Hi%20Mrityunjay%2C%20I%20found%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%20Are%20you%20available%20for%20a%20quick%20chat%3F"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/92ae97590fa978308d3c27222d34856252fb30f3/assets/whatsapp-me.svg" width="145" alt="WhatsApp me"></a>
+  <a href="https://mrityunjayy.netlify.app/"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/f2b7286e5b1441c151eca6bc0926a8b33640f55a/assets/view-portfolio.svg" width="145" alt="View portfolio"></a>
+  <a href="https://mrityunjayy.netlify.app/Mrityunjay_Acharya_Resume.pdf"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/f2b7286e5b1441c151eca6bc0926a8b33640f55a/assets/view-resume.svg" width="145" alt="View résumé"></a>
+  <a href="https://www.linkedin.com/in/mrityunjay-acharya-a570b5280/"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/f2b7286e5b1441c151eca6bc0926a8b33640f55a/assets/linkedin.svg" width="145" alt="LinkedIn"></a>
+  <a href="mailto:acharyamrityunjay05@gmail.com?subject=Opportunity%20for%20Mrityunjay%20Acharya&amp;body=Hi%20Mrityunjay%2C%0D%0A%0D%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%0D%0A%0D%0ARole%3A%0D%0ACompany%3A%0D%0ARole%20link%20(optional)%3A%0D%0A%0D%0AAre%20you%20available%20for%20a%20quick%20chat%3F"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/f2b7286e5b1441c151eca6bc0926a8b33640f55a/assets/email-me.svg" width="145" alt="Email me"></a>
+  <a href="https://wa.me/917021090672?text=Hi%20Mrityunjay%2C%20I%20found%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20about%20a%20role.%20Are%20you%20available%20for%20a%20quick%20chat%3F"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/f2b7286e5b1441c151eca6bc0926a8b33640f55a/assets/whatsapp-me.svg" width="145" alt="WhatsApp me"></a>
 </p>
 
 <p align="center">
@@ -22,14 +22,14 @@
 
 ## Projects
 
-<h3><a href="https://github.com/Mrityunjay-2005/automl-main"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/95d91b370ddb28514a8a597b46c9d5f3e4917baa/assets/glass-automl.svg" width="244" alt="AutoML Workbench · Automated model comparison"></a></h3>
+<h3><a href="https://github.com/Mrityunjay-2005/automl-main"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/f2b7286e5b1441c151eca6bc0926a8b33640f55a/assets/glass-automl.svg" width="244" alt="AutoML Workbench · Automated model comparison"></a></h3>
 
 > Upload a tabular dataset, choose a target, and compare classification or regression models in the browser. Review the leaderboard and export the selected model with a Python prediction script.
 
 **Python · FastAPI · PyCaret · React**  
 [Project walkthrough](https://github.com/Mrityunjay-2005/automl-main#readme) · [Training pipeline](https://github.com/Mrityunjay-2005/automl-main/blob/main/backend/training.py) · [Results UI](https://github.com/Mrityunjay-2005/automl-main/blob/main/frontend/src/pages/Results.jsx)
 
-<h3><a href="https://github.com/Mrityunjay-2005/edushield"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/5952629d4aaf726a6a30e962ce0e3386ccccbe4a/assets/glass-edushield.svg" width="244" alt="EduShield · Coding-exam prototype"></a></h3>
+<h3><a href="https://github.com/Mrityunjay-2005/edushield"><img src="https://raw.githubusercontent.com/Mrityunjay-2005/Mrityunjay-2005/f2b7286e5b1441c151eca6bc0926a8b33640f55a/assets/glass-edushield.svg" width="244" alt="EduShield · Coding-exam prototype"></a></h3>
 
 > I built a **PyQt desktop client** for running coding exams and a **Flask dashboard** for reviewing exam activity. A **scikit-learn model** and rule-based scoring flag activity for review.
 
