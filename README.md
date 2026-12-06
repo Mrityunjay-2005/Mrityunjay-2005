@@ -14,8 +14,8 @@
 
 <table align="center">
   <tr>
-    <td width="248" align="center" valign="middle">
-      <img src="assets/hi.gif" width="248" alt="Animated developer waving from behind a laptop">
+    <td width="384" align="center" valign="middle">
+      <img src="assets/hi.gif" width="384" alt="Animated developer waving from behind a laptop">
     </td>
     <td width="380" valign="middle">
       <p>I’m a <strong>final-year AI/ML engineering student</strong>. I build and compare machine learning models, turn data into interactive dashboards, and automate workflows with Python and n8n.</p>
