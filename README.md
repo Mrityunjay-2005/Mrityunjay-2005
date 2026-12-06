@@ -28,8 +28,10 @@
 
 ## Languages and Tools
 
-### Programming & frontend
-
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+<h3>Programming &amp; frontend</h3>
 <p>
   <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" width="39" alt="Python" title="Python"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg" width="39" alt="JavaScript" title="JavaScript"></a>
@@ -40,9 +42,7 @@
   <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg" width="39" alt="React" title="React"></a>
   <a href="https://vite.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/vite/vite-original.svg" width="39" alt="Vite" title="Vite"></a>
 </p>
-
-### Machine learning & computer vision
-
+<h3>Machine learning &amp; computer vision</h3>
 <p>
   <a href="https://scikit-learn.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/scikitlearn/scikitlearn-original.svg" width="39" alt="scikit-learn" title="scikit-learn"></a>
   <a href="https://www.tensorflow.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/tensorflow/tensorflow-original.svg" width="39" alt="TensorFlow" title="TensorFlow"></a>
@@ -51,9 +51,7 @@
   <a href="https://developers.google.com/edge/mediapipe/solutions"><img src="https://developers.google.com/static/mediapipe/images/mediapipe_icon.svg" width="39" alt="MediaPipe" title="MediaPipe"></a>
   <a href="https://www.pycaret.net/en/stable/index.html"><img src="https://raw.githubusercontent.com/pycaret/pycaret/5ec8f6622bff8a9089f8b2434ac0cd3809f9d65d/docs/images/logo.png" width="72" alt="PyCaret" title="PyCaret"></a>
 </p>
-
-### Data, visualization & databases
-
+<h3>Data, visualization &amp; databases</h3>
 <p>
   <a href="https://pandas.pydata.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/pandas/pandas-original.svg" width="39" alt="pandas" title="pandas"></a>
   <a href="https://numpy.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/numpy/numpy-original.svg" width="39" alt="NumPy" title="NumPy"></a>
@@ -65,9 +63,9 @@
   <a href="https://sqlite.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/sqlite/sqlite-original.svg" width="39" alt="SQLite" title="SQLite"></a>
   <a href="https://streamlit.io/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/streamlit/streamlit-original.svg" width="39" alt="Streamlit" title="Streamlit"></a>
 </p>
-
-### Automation, AI APIs & application frameworks
-
+    </td>
+    <td width="50%" valign="top">
+<h3>Automation, AI APIs &amp; application frameworks</h3>
 <p>
   <a href="https://n8n.io/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/n8n/n8n-original.svg" width="39" alt="n8n" title="n8n"></a>
   <a href="https://ai.google.dev/gemini-api/docs"><img src="https://raw.githubusercontent.com/gilbarbara/logos/875d71c5a8e4aa90a33f8b3ea15b8945de9cc183/logos/google-gemini-icon.svg" width="39" alt="Gemini API" title="Gemini API"></a>
@@ -76,9 +74,7 @@
   <a href="https://flask.palletsprojects.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/flask/flask-original.svg" width="39" alt="Flask" title="Flask"></a>
   <a href="https://www.riverbankcomputing.com/software/pyqt/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/qt/qt-original.svg" width="39" alt="PyQt" title="PyQt"></a>
 </p>
-
-### Developer & design tools
-
+<h3>Developer &amp; design tools</h3>
 <p>
   <a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/vscode/vscode-original.svg" width="39" alt="Visual Studio Code" title="Visual Studio Code"></a>
   <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg" width="39" alt="Git" title="Git"></a>
@@ -88,10 +84,11 @@
   <a href="https://www.adobe.com/products/illustrator.html"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/illustrator/illustrator-original.svg" width="39" alt="Adobe Illustrator" title="Adobe Illustrator"></a>
   <a href="https://www.canva.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/canva/canva-original.svg" width="39" alt="Canva" title="Canva"></a>
 </p>
-
-**Methods** · SQL · OOP · data structures and algorithms · responsive web design · REST API integration · workflow automation · prompt engineering · CNNs and ResNet · model training
-
-**Currently learning** · AI agents · Docker
+<p><strong>Methods</strong> · SQL · OOP · data structures and algorithms · responsive web design · REST API integration · workflow automation · prompt engineering · CNNs and ResNet · model training</p>
+<p><strong>Currently learning</strong> · AI agents · Docker</p>
+    </td>
+  </tr>
+</table>
 
 ## Projects
 
