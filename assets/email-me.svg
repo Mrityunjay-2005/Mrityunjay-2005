@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="172" height="49" viewBox="0 0 172 49" role="img" aria-label="Email me">
 <defs>
- <linearGradient id="glass" x1="0%" y1="0%" x2="64%" y2="100%"><stop stop-color="#9e5e66"/><stop offset=".28" stop-color="#6b3b50"/><stop offset=".73" stop-color="#492c40"/><stop offset="1" stop-color="#754453"/></linearGradient>
- <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ffc4b4" stop-opacity=".76"/><stop offset=".45" stop-color="#e4e4ff" stop-opacity=".16"/><stop offset="1" stop-color="#d5d6fb" stop-opacity=".47"/></linearGradient>
+ <linearGradient id="glass" x1="0%" y1="0%" x2="35%" y2="100%"><stop stop-color="#495059"/><stop offset=".18" stop-color="#363c43"/><stop offset=".68" stop-color="#1c2127"/><stop offset="1" stop-color="#30373e"/></linearGradient>
+ <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#e9eff5" stop-opacity=".76"/><stop offset=".45" stop-color="#e9eff5" stop-opacity=".16"/><stop offset="1" stop-color="#e9eff5" stop-opacity=".47"/></linearGradient>
  <linearGradient id="shine"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".36" stop-color="#fff" stop-opacity=".68"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 </defs>
-<rect x="2" y="5" width="168" height="41" rx="20.5" fill="#101018" fill-opacity=".58"/>
+<rect x="2" y="5" width="168" height="41" rx="20.5" fill="#101316" fill-opacity=".58"/>
 <rect x="1.5" y="1.5" width="169" height="43" rx="21.5" fill="url(#glass)" stroke="url(#edge)"/>
 <path d="M17 7c3-2 6-2.5 12-2.5h102" fill="none" stroke="url(#shine)" stroke-width="1.2"/>
-<path d="M3 6h18v13H3z M3 7l9 7 9-7" transform="translate(16 14) scale(.75)" fill="none" stroke="#ffc4b4" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="43" y="28.6" fill="#fcfbff" font-family="system-ui,Arial,sans-serif" font-size="16" font-weight="600">Email me</text>
-<path d="m150 19 4 4-4 4" fill="none" stroke="#ffc4b4" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+<path d="M3 6h18v13H3z M3 7l9 7 9-7" transform="translate(16 14) scale(.75)" fill="none" stroke="#e4d2b0" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="28.6" fill="#f3f5f7" font-family="system-ui,Arial,sans-serif" font-size="16" font-weight="600">Email me</text>
+<path d="m150 19 4 4-4 4" fill="none" stroke="#aeb8c2" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
 </svg>
