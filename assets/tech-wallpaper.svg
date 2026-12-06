@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="225" viewBox="0 0 960 225" role="img" aria-labelledby="t d">
 <title id="t">Mrityunjay’s technology wallpaper</title><desc id="d">Frosted tiles featuring Python, scikit-learn, n8n, React, machine learning, and SQL over a flowing ember ribbon with animated circuit traces at the edges.</desc>
-<defs><linearGradient id="tile-surface" x1="0%" y1="0%" x2="44%" y2="100%"><stop offset="0" stop-color="#ffffff" stop-opacity="0.82"/><stop offset="0.24" stop-color="#fbfdff" stop-opacity="0.65"/><stop offset="0.65" stop-color="#f4f8ff" stop-opacity="0.29"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.72"/></linearGradient><linearGradient id="tile-rim" x1="0%" y1="0%" x2="44%" y2="100%"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.33" stop-color="#ffffff" stop-opacity="0.73"/><stop offset="0.65" stop-color="#b2c2d7" stop-opacity="0.67"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.92"/></linearGradient>
+<defs><linearGradient id="tile-surface" x1="0%" y1="0%" x2="24%" y2="100%"><stop offset="0" stop-color="#62626a" stop-opacity="0.79"/><stop offset="0.18" stop-color="#35363c" stop-opacity="0.75"/><stop offset="0.54" stop-color="#191a20" stop-opacity="0.77"/><stop offset="0.78" stop-color="#101116" stop-opacity="0.82"/><stop offset="1" stop-color="#3b3c43" stop-opacity="0.74"/></linearGradient><linearGradient id="tile-rim" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#f1f4fa" stop-opacity="0.64"/><stop offset="0.28" stop-color="#d0d5de" stop-opacity="0.25"/><stop offset="0.55" stop-color="#afb8c4" stop-opacity="0.12"/><stop offset="0.86" stop-color="#c1c9d3" stop-opacity="0.25"/><stop offset="1" stop-color="#e3e9f1" stop-opacity="0.48"/></linearGradient>
  <clipPath id="frame"><rect x="1" y="1" width="958" height="223" rx="21"/></clipPath>
  <linearGradient id="bg" x1="0%" y1="0%" x2="44%" y2="100%"><stop offset="0" stop-color="#bfcde1"/><stop offset="0.5" stop-color="#dfe8f2"/><stop offset="1" stop-color="#c2d3e8"/></linearGradient>
  <linearGradient id="glass" x2="95%" y2="100%"><stop stop-color="#333348"/><stop offset=".53" stop-color="#272838"/><stop offset="1" stop-color="#36364b"/></linearGradient>
@@ -23,52 +23,52 @@
  <use href="#ember-curve" fill="none" stroke="url(#ember-edge)" stroke-width="4.5" opacity=".8" filter="url(#ember-rim)"/>
  <use href="#traces"/><use href="#traces" transform="translate(960 225) rotate(180)"/>
  <g transform="translate(205 91) rotate(-15)">
- <g color="#287ab7"><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="4s" repeatCount="indefinite"/>
- <rect x="-48" y="-42" width="96" height="89" rx="16" fill="#536e90" opacity=".20"/>
+ <g color="#74b9f4"><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="4s" repeatCount="indefinite"/>
+ <rect x="-48" y="-42" width="96" height="89" rx="16" fill="#08090c" opacity=".45"/>
  <rect x="-48" y="-47" width="96" height="89" rx="16" fill="url(#tile-surface)" stroke="url(#tile-rim)"/>
- <path d="M-32-42H25" stroke="#ffffff" opacity=".8" stroke-linecap="round"/>
- <g transform="translate(0 -9)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 3v-10q0-7 7-7h9q7 0 7 7v5H-4"/><path d="M-4 1h17v8q0 6-7 6H-4q-6 0-6-6V5h15" stroke="#cc9317"/><circle cx="-4" cy="-9" r="1" fill="currentColor"/><circle cx="5" cy="10" r="1" fill="#cc9317" stroke="#cc9317"/></g>
- <text x="0" y="24" text-anchor="middle" fill="#25334a" font-family="system-ui,Arial,sans-serif" font-size="12.5" font-weight="650">Python</text>
+ <path d="M-32-42H25" stroke="#f3f5f9" opacity=".46" stroke-linecap="round"/>
+ <g transform="translate(0 -9)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 3v-10q0-7 7-7h9q7 0 7 7v5H-4"/><path d="M-4 1h17v8q0 6-7 6H-4q-6 0-6-6V5h15" stroke="#ffd34e"/><circle cx="-4" cy="-9" r="1" fill="currentColor"/><circle cx="5" cy="10" r="1" fill="#ffd34e" stroke="#ffd34e"/></g>
+ <text x="0" y="24" text-anchor="middle" fill="#f6f5f7" font-family="system-ui,Arial,sans-serif" font-size="12.5" font-weight="650">Python</text>
  </g></g>
 <g transform="translate(313 138) rotate(11)">
- <g color="#1682aa"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.45s" repeatCount="indefinite"/>
+ <g color="#5dbdec"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.45s" repeatCount="indefinite"/>
  <rect x="-48" y="-42" width="96" height="89" rx="16" fill="#536e90" opacity=".55"/>
  <rect x="-48" y="-47" width="96" height="89" rx="16" fill="url(#tile-surface)" stroke="url(#tile-rim)"/>
- <path d="M-32-42H25" stroke="#ffffff" opacity=".8" stroke-linecap="round"/>
- <g transform="translate(0 -9)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 8-3-10 13 7M-12 8l17 5 8-6M-3-10 5 13"/><circle cx="-12" cy="8" r="3" fill="#e2eef9"/><circle cx="-3" cy="-10" r="3" fill="#e2eef9"/><circle cx="13" cy="7" r="3" fill="#e2eef9" stroke="#bf621a"/><circle cx="5" cy="13" r="3" fill="#e2eef9" stroke="#bf621a"/></g>
- <text x="0" y="24" text-anchor="middle" fill="#25334a" font-family="system-ui,Arial,sans-serif" font-size="12.5" font-weight="650">scikit-learn</text>
+ <path d="M-32-42H25" stroke="#f3f5f9" opacity=".46" stroke-linecap="round"/>
+ <g transform="translate(0 -9)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 8-3-10 13 7M-12 8l17 5 8-6M-3-10 5 13"/><circle cx="-12" cy="8" r="3" fill="#27282e"/><circle cx="-3" cy="-10" r="3" fill="#27282e"/><circle cx="13" cy="7" r="3" fill="#27282e" stroke="#ffa355"/><circle cx="5" cy="13" r="3" fill="#27282e" stroke="#ffa355"/></g>
+ <text x="0" y="24" text-anchor="middle" fill="#f6f5f7" font-family="system-ui,Arial,sans-serif" font-size="12.5" font-weight="650">scikit-learn</text>
  </g></g>
 <g transform="translate(423 83) rotate(-9)">
- <g color="#d6416d"><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="4.9s" repeatCount="indefinite"/>
+ <g color="#ff779b"><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="4.9s" repeatCount="indefinite"/>
  <rect x="-48" y="-42" width="96" height="89" rx="16" fill="#536e90" opacity=".55"/>
  <rect x="-48" y="-47" width="96" height="89" rx="16" fill="url(#tile-surface)" stroke="url(#tile-rim)"/>
- <path d="M-32-42H25" stroke="#ffffff" opacity=".8" stroke-linecap="round"/>
+ <path d="M-32-42H25" stroke="#f3f5f9" opacity=".46" stroke-linecap="round"/>
  <g transform="translate(0 -9)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 0h10m5 0h5l7-8h5M4 0l7 8h5"/><circle cx="-17" cy="0" r="2.5"/><circle cx="-3" cy="0" r="3"/><circle cx="17" cy="-8" r="2.5"/><circle cx="17" cy="8" r="2.5"/></g>
- <text x="0" y="24" text-anchor="middle" fill="#25334a" font-family="system-ui,Arial,sans-serif" font-size="12.5" font-weight="650">n8n</text>
+ <text x="0" y="24" text-anchor="middle" fill="#f6f5f7" font-family="system-ui,Arial,sans-serif" font-size="12.5" font-weight="650">n8n</text>
  </g></g>
 <g transform="translate(536 138) rotate(10)">
- <g color="#087f9a"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.35s" repeatCount="indefinite"/>
+ <g color="#61dafb"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.35s" repeatCount="indefinite"/>
  <rect x="-48" y="-42" width="96" height="89" rx="16" fill="#536e90" opacity=".55"/>
  <rect x="-48" y="-47" width="96" height="89" rx="16" fill="url(#tile-surface)" stroke="url(#tile-rim)"/>
- <path d="M-32-42H25" stroke="#ffffff" opacity=".8" stroke-linecap="round"/>
+ <path d="M-32-42H25" stroke="#f3f5f9" opacity=".46" stroke-linecap="round"/>
  <g transform="translate(0 -9)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse rx="17" ry="6"/><ellipse rx="17" ry="6" transform="rotate(60)"/><ellipse rx="17" ry="6" transform="rotate(120)"/><circle r="2.5" fill="currentColor"/></g>
- <text x="0" y="24" text-anchor="middle" fill="#25334a" font-family="system-ui,Arial,sans-serif" font-size="12.5" font-weight="650">React</text>
+ <text x="0" y="24" text-anchor="middle" fill="#f6f5f7" font-family="system-ui,Arial,sans-serif" font-size="12.5" font-weight="650">React</text>
  </g></g>
 <g transform="translate(646 84) rotate(-10)">
- <g color="#576db2"><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="5.8s" repeatCount="indefinite"/>
+ <g color="#c3c9ff"><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="5.8s" repeatCount="indefinite"/>
  <rect x="-48" y="-42" width="96" height="89" rx="16" fill="#536e90" opacity=".55"/>
  <rect x="-48" y="-47" width="96" height="89" rx="16" fill="url(#tile-surface)" stroke="url(#tile-rim)"/>
- <path d="M-32-42H25" stroke="#ffffff" opacity=".8" stroke-linecap="round"/>
+ <path d="M-32-42H25" stroke="#f3f5f9" opacity=".46" stroke-linecap="round"/>
  <g transform="translate(0 -9)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 8V-8l6 9 6-9V8m8-16V8h12"/></g>
- <text x="0" y="24" text-anchor="middle" fill="#25334a" font-family="system-ui,Arial,sans-serif" font-size="10.8" font-weight="650">Machine learning</text>
+ <text x="0" y="24" text-anchor="middle" fill="#f6f5f7" font-family="system-ui,Arial,sans-serif" font-size="10.8" font-weight="650">Machine learning</text>
  </g></g>
 <g transform="translate(757 128) rotate(14)">
- <g color="#a9641f"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6.25s" repeatCount="indefinite"/>
+ <g color="#ffd181"><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6.25s" repeatCount="indefinite"/>
  <rect x="-48" y="-42" width="96" height="89" rx="16" fill="#536e90" opacity=".55"/>
  <rect x="-48" y="-47" width="96" height="89" rx="16" fill="url(#tile-surface)" stroke="url(#tile-rim)"/>
- <path d="M-32-42H25" stroke="#ffffff" opacity=".8" stroke-linecap="round"/>
+ <path d="M-32-42H25" stroke="#f3f5f9" opacity=".46" stroke-linecap="round"/>
  <g transform="translate(0 -9)" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="-10" rx="13" ry="5"/><path d="M-13-10v20c0 7 26 7 26 0v-20M-13-4c0 7 26 7 26 0m-26 7c0 7 26 7 26 0"/></g>
- <text x="0" y="24" text-anchor="middle" fill="#25334a" font-family="system-ui,Arial,sans-serif" font-size="12.5" font-weight="650">SQL</text>
+ <text x="0" y="24" text-anchor="middle" fill="#f6f5f7" font-family="system-ui,Arial,sans-serif" font-size="12.5" font-weight="650">SQL</text>
  </g></g>
 </g>
 <rect x="1" y="1" width="958" height="223" rx="21" fill="none" stroke="#f2b5a1" stroke-opacity=".35" stroke-width="1.4"/>
