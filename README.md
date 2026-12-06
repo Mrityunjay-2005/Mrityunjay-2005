@@ -49,11 +49,11 @@ Worked on **medical image classification** and **time-series forecasting**. Impl
 
 | Area | Tools |
 | :-- | :-- |
-| **Machine learning & computer vision** | Python, scikit-learn, TensorFlow, Keras, OpenCV |
-| **Data analysis & visualization** | pandas, NumPy, Jupyter, Matplotlib, Plotly, Power BI |
-| **Automation & APIs** | n8n, REST APIs |
-| **Application development** | Flask, PyQt, Streamlit |
-| **Frontend** | React, TypeScript, JavaScript, Vite, HTML, CSS |
-| **Databases** | SQL, MySQL, SQLite |
+| 🟣 **Machine learning & computer vision** | Python, scikit-learn, TensorFlow, Keras, OpenCV |
+| 🔵 **Data analysis & visualization** | pandas, NumPy, Jupyter, Matplotlib, Plotly, Power BI |
+| 🟠 **Automation & APIs** | n8n, REST APIs |
+| 🟢 **Application development** | Flask, PyQt, Streamlit |
+| 🟡 **Frontend** | React, TypeScript, JavaScript, Vite, HTML, CSS |
+| 🔴 **Databases** | SQL, MySQL, SQLite |
 
 [Browse all public repositories](https://github.com/Mrityunjay-2005?tab=repositories)
